@@ -1,0 +1,1 @@
+First commit: página inicial estava carregando com "Olá Mundo" já com templates (header/footer/scripts) e navbar do curso de bootstrap. 
